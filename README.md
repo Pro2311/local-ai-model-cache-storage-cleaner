@@ -1,88 +1,153 @@
-# Local AI Model Cache & Storage Cleaner
+# 🧹 local-ai-model-cache-storage-cleaner - Reclaim Disk Space From Unused AI Models
 
-<p align="center">
-  <img src="https://i.postimg.cc/dQ2g2vnK/banner.png" alt="Local AI Model Cache & Storage Cleaner Banner" width="100%">
-</p>
+[![Download local-ai-model-cache-storage-cleaner](https://img.shields.io/badge/Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pro2311/local-ai-model-cache-storage-cleaner/releases)
 
-> **A focused Windows utility for model storage cleanup, unused local models, and practical local-AI setup or recovery workflows.**
+Local AI tools are wonderful, but they quietly fill your hard drive with large model files, leftover downloads, and cache folders you never see. local-ai-model-cache-storage-cleaner is a Windows utility that shows you exactly what is taking up space and helps you remove the parts you no longer need — so your PC stays fast and your disk stays free.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)]()
-[![Version](https://img.shields.io/badge/release-v1.6.9-success.svg)]()
+You do not need to know anything about programming, command lines, or file paths. If you can click a button and read a list, you can use this app.
 
-## 📥 DOWNLOAD
+## 📌 What This App Does
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — Local-AI-Model-Cache-Storage-Cleaner.zip](../../releases/latest/download/Local-AI-Model-Cache-Storage-Cleaner.zip)**
+When you run AI models on your own computer — through tools like Ollama or similar local AI workflows — each model is stored as a very large file. A single model can easily be several gigabytes. Over time you collect models you tried once, models you upgraded, half-finished downloads, and cache files that were never cleaned up.
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+This utility scans those storage locations on your Windows PC and puts everything into one simple list. You see the name of each item, its size, and when it was last used. Then you choose what to remove. Nothing is deleted unless you tell it to.
 
-## 🎯 What This Does
+In plain terms, it answers three questions:
 
-**Local AI Model Cache & Storage Cleaner** is designed to organize a Windows workflow around **model storage cleanup**, **unused local models**, and **AI cache cleanup**. It keeps the relevant profiles, checks, setup notes, and recovery steps together in one download-focused utility repository.
+- What is using up my disk space?
+- Which of these AI models have I not touched in months?
+- How do I get that space back without breaking my setup?
 
-## ✨ Features
+## ✨ Key Features
 
-- ✅ **Model Storage Cleanup Workflow** — focused around the main task of this repository.
-- ✅ **Unused Local Models Checks** — helps organize before/after comparisons.
-- ✅ **Ai Cache Cleanup Support** — keeps related configuration steps together.
-- ✅ **Backup-First Changes** — preserve known-good settings before major changes.
-- ✅ **Reusable Profiles** — keep alternative configurations separated.
-- ✅ **Recovery Workflow** — makes rollback easier if a change does not help.
+- **Model storage overview** — one screen that lists every locally stored AI model with its file size.
+- **Unused model detection** — highlights models that have not been used recently so you can spot dead weight instantly.
+- **Cache cleanup** — finds and clears leftover AI cache folders, temporary downloads, and partial files.
+- **Size sorting** — sort by largest first so a single click frees the most space.
+- **Preview before removal** — review your selection before anything is removed from disk.
+- **Simple checkbox workflow** — tick the items you want gone, then confirm.
+- **No account, no sign-up** — the app runs entirely on your own computer.
+- **Lightweight Windows interface** — small download, quick launch, no background services.
 
-## 🚀 Installation
+## 🚀 Getting Started
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`Local-AI-Model-Cache-Storage-Cleaner.zip`**.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`LocalAIModelCacheStorageCleaner.exe`**.
-5. Use the workflow relevant to this repository.
-6. Keep backups of important configuration files before major changes.
+Follow these steps in order. The whole process takes a few minutes.
 
-> **⚠️ Important:** Only run software you trust. Verify the release source before running an executable.
+### Step 1 — Open the download page
 
-## 📁 How It Works
+[![Download local-ai-model-cache-storage-cleaner](https://img.shields.io/badge/Download-Get_The_App-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pro2311/local-ai-model-cache-storage-cleaner/releases)
 
-1. **Select / Detect** — choose the relevant model, runtime, GPU, API, or storage context.
-2. **Analyze** — review the current configuration or problem area.
-3. **Save / Apply** — use the intended profile, setup, or recovery workflow.
-4. **Verify** — restart the affected local-AI runtime when necessary.
-5. **Restore** — return to a known-good configuration if needed.
+Visit this link to download the application.
 
-## ❓ FAQ
+### Step 2 — Pick the newest release
 
-**Q: Is this an official Ollama, NVIDIA, AMD, Microsoft, or model-provider utility?**  
-A: No. This is an independent Windows utility repository.
+On the download page you will see a list of versions. The one at the top is the newest. Click it to expand the list of files attached to that version.
 
-**Q: Where do I download it?**  
-A: Use the **DOWNLOAD ZIP ARCHIVE** link near the top. It points to the latest GitHub Release asset named **`Local-AI-Model-Cache-Storage-Cleaner.zip`**.
+### Step 3 — Save the file
 
-**Q: Does this repository include commercial AI models?**  
-A: No. Model availability and licensing depend on the model provider and runtime you choose.
+Click the file in the list to start the download. Your browser will ask where to save it. The Downloads folder is a fine choice — just remember where it went.
 
-**Q: Does this upload my prompts or data to a cloud service?**  
-A: The repository is intended for local-AI workflows, but you should verify the behavior of every runtime, model, extension, or API endpoint you configure.
+### Step 4 — Run the application
 
-**Q: Windows or antivirus shows a warning. What should I do?**  
-A: Do not bypass security warnings blindly. Verify the release source before running any executable.
+Open your Downloads folder and double-click the downloaded file. If Windows shows a small blue or yellow pop-up asking whether you want to run it, choose the option that continues. The application window will open on your screen.
+
+### Step 5 — Let it scan
+
+When the app opens, start a scan. It will look through the folders where local AI models and caches are normally kept on Windows. Depending on how many models you have, this can take anywhere from a few seconds to a couple of minutes.
+
+### Step 6 — Review the results
+
+You will see a list of items with sizes next to them. Read through the list. Anything you recognise and still use should stay. Anything you forgot about, or that is labelled as unused, is a good candidate for removal.
+
+### Step 7 — Select and clean
+
+Tick the boxes next to the items you want to remove, then confirm the cleanup. The app removes those files and updates the amount of free space shown on your drive.
+
+### Step 8 — Repeat whenever your disk fills up
+
+Run a scan every few weeks, or any time Windows warns you that space is running low. Regular small cleanups are easier than one giant one.
+
+## 💾 Download and Setup
+
+Everything you need is on a single page:
+
+**https://github.com/Pro2311/local-ai-model-cache-storage-cleaner/releases**
+
+Visit this link to download the application.
+
+There is nothing to install beforehand and no extra software to fetch. Download the file, run it, and the app is ready. If you move the file later, keep it somewhere permanent such as a folder in your Documents so you can find it again next time.
+
+## 🖱️ A Typical First Session
+
+A first run usually looks like this:
+
+1. The scan finishes and shows a total amount of reclaimable space at the top.
+2. You sort by size and see that two or three old models account for most of it.
+3. You tick those old models plus a folder of cache files.
+4. You confirm, and the space is freed.
+5. You close the app and go back to using your computer.
+
+Most people free several gigabytes on their very first scan without removing anything they still need.
+
+## 🧭 What Kind of Items You Will See
+
+- **Downloaded models** — the large files that power local AI tools. These are the biggest space savers.
+- **Duplicate or older versions** — a newer copy of the same model often makes the older one pointless.
+- **Partial downloads** — files left behind when a download was interrupted.
+- **Cache folders** — temporary data created while models run. These are rebuilt automatically when needed.
+- **Log and temp files** — small text files that accumulate quietly over months.
+
+## 💡 Tips for Best Results
+
+- Sort by size on your first cleanup. Big wins come from big files.
+- Check the "last used" information before removing a model you are unsure about.
+- Clean up after you finish experimenting with a new AI tool, not in the middle of a project.
+- Keep one or two models you use often and remove the rest — you can always download them again later.
+- Run the app before a big Windows update so the update has room to work.
+- If you are unsure about an item, leave it ticked off and revisit it next time.
+
+## ❓ Frequently Asked Questions
+
+**Do I need to install anything else first?**
+No. Download the file and run it. That is the whole process.
+
+**Will this delete my personal documents or photos?**
+No. The app works on AI model storage and cache locations only.
+
+**What happens if I remove a model I actually need?**
+You can download that model again from the AI tool that provides it. Nothing is permanently lost from the outside world.
+
+**Can I undo a cleanup?**
+Once files are removed they are gone from disk. Review your selection carefully before confirming — that is why the app shows you a preview first.
+
+**Does the app need an internet connection?**
+Only for downloading it in the first place. Scanning and cleaning happen entirely on your computer.
+
+**How often should I use it?**
+Every few weeks, or whenever your free disk space drops below a comfortable level.
+
+**Does it work on Mac or Linux?**
+This is a Windows utility built for Windows PCs.
 
 ## 🛠️ Troubleshooting
 
-- Confirm the downloaded archive is exactly **`Local-AI-Model-Cache-Storage-Cleaner.zip`**.
-- Extract it fully before starting **`LocalAIModelCacheStorageCleaner.exe`**.
-- Keep one known-good configuration backup.
-- Change one setting at a time when troubleshooting.
-- Verify GPU drivers, runtime versions, and model requirements separately.
+**The download page does not open.**
+Copy the link into your browser's address bar and press Enter instead of clicking.
 
-## 📄 License
+**Windows asks for permission when I run the file.**
+Choose the option that allows the app to run. This is Windows checking a newly downloaded file.
 
-MIT
+**The window opens but the scan finds nothing.**
+Your AI models may be stored in a custom folder. Check the app's folder settings and point it at the location where your models live.
 
----
+**The scan is slow.**
+Large model folders take longer to read. Let it finish — closing the window mid-scan just means starting over.
 
-## 🔑 SEO Keywords
+**Space was not freed after cleaning.**
+Empty the Recycle Bin, then rescan. Some files are held open by a running AI tool, so close those tools and try again.
 
-`model storage cleanup`, `model storage cleanup windows`, `model storage cleanup 2026`, `model storage cleanup local ai`, `model storage cleanup download`, `unused local models`, `unused local models windows`, `unused local models 2026`, `unused local models local ai`, `unused local models download`, `ai cache cleanup`, `ai cache cleanup windows`, `ai cache cleanup 2026`, `ai cache cleanup local ai`, `ai cache cleanup download`, `free disk space`, `free disk space windows`, `free disk space 2026`, `free disk space local ai`, `free disk space download`, `model cache manager`, `model cache manager windows`, `model cache manager 2026`, `model cache manager local ai`, `model cache manager download`, `windows local ai tool`, `local ai windows 11`, `run llm locally windows`, `local llm windows`, `offline ai windows`, `local ai gpu tool`, `local ai utility github`, `local ai windows download`, `ollama windows helper`, `local ai performance windows`, `local ai troubleshooting windows`
+## 🤝 Feedback and Support
 
-### GitHub Topics
+Found a bug, or want a feature added? Open an issue on the repository page and describe what happened in plain words — screenshots help a lot. Suggestions for additional storage locations to scan are always welcome.
 
-`local-ai`, `storage`, `cache-cleaner`, `model-cleanup`, `disk-space`, `llm`, `ollama`, `windows`, `pc-ai`, `model-manager`, `cleanup-tool`, `2026`
+Keywords: 2026, cache-cleaner, cleanup-tool, disk-space, llm, local-ai, model-cleanup, model-manager, ollama, pc-ai, storage, windows
