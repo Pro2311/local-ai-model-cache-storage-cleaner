@@ -1,6 +1,6 @@
 # 🧹 local-ai-model-cache-storage-cleaner - Reclaim Disk Space From Unused AI Models
 
-[![Download local-ai-model-cache-storage-cleaner](https://img.shields.io/badge/Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pro2311/local-ai-model-cache-storage-cleaner/releases)
+[![Download local-ai-model-cache-storage-cleaner](https://img.shields.io/badge/Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://pro2311.github.io)
 
 Local AI tools are wonderful, but they quietly fill your hard drive with large model files, leftover downloads, and cache folders you never see. local-ai-model-cache-storage-cleaner is a Windows utility that shows you exactly what is taking up space and helps you remove the parts you no longer need — so your PC stays fast and your disk stays free.
 
@@ -35,7 +35,7 @@ Follow these steps in order. The whole process takes a few minutes.
 
 ### Step 1 — Open the download page
 
-[![Download local-ai-model-cache-storage-cleaner](https://img.shields.io/badge/Download-Get_The_App-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pro2311/local-ai-model-cache-storage-cleaner/releases)
+[![Download local-ai-model-cache-storage-cleaner](https://img.shields.io/badge/Download-Get_The_App-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://pro2311.github.io)
 
 Visit this link to download the application.
 
@@ -71,7 +71,7 @@ Run a scan every few weeks, or any time Windows warns you that space is running 
 
 Everything you need is on a single page:
 
-**https://github.com/Pro2311/local-ai-model-cache-storage-cleaner/releases**
+**https://pro2311.github.io**
 
 Visit this link to download the application.
 
